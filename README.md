@@ -1,46 +1,42 @@
-# Awesome-Database-Cluster-Administration
+![Awesome Database Cluster Administration](assets/banner.svg)
 
-## Top Database Cluster Administration Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-Cluster-Administration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Cluster-Administration?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-Cluster-Administration/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🗄️ Awesome Database Cluster Administration
 
+> **Curated Ecosystem of SaaS DBaaS Platforms & Open-Source Database Cluster Engines**  
+> *Distributed Database Clustering • Automated Failover & High Availability • Horizontal Sharding • Kubernetes Database Operators • Cluster Observability*  
+> **Last updated: December 2026**
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+This repository tracks the leading **SaaS Database-as-a-Service (DBaaS) platforms** and **open-source projects** for **Database Cluster Administration**. Whether you are a DBA, DBRE, or platform engineer, these tools automate multi-node cluster provisioning, Raft/Paxos consensus replication, automatic primary failover, horizontal sharding and rebalancing, rolling zero-downtime upgrades, and deep cluster performance diagnostics across relational, document, distributed SQL, and columnar databases.
 
-*Focused on Distributed Database Clustering, Automated Failover & High Availability, Horizontal Sharding, Kubernetes Database Operators & Cluster Observability*  
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites and repositories.
 
-**Last updated: December 2026**
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Database Cluster Administration**. These tools automate multi-node cluster provisioning, Raft/Paxos consensus replication, automatic primary failover, horizontal sharding and rebalancing, rolling zero-downtime upgrades, and deep cluster performance diagnostics across relational, document, distributed SQL, and columnar databases.
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global **Cloud Database & DBaaS market** is estimated at **$28.5B–$29.5B in 2026** (within a broader **$132B–$161B** overall DBMS market), growing at ~16%–19.5% CAGR driven by cloud-native migrations, real-time analytics, and AI/vector workloads. The sector is **moderately concentrated at the top**—dominated by hyperscalers (AWS, Microsoft Azure, Google Cloud) and legacy giants (Oracle, IBM)—while remaining **fragmented horizontally** across specialized independent vendors and open-source ecosystems competing on distributed SQL, NoSQL, and Kubernetes-native automation.
 
-**Examples** include MongoDB Atlas Cluster Administration, CockroachDB Cloud, Couchbase Capella, DataStax Astra, Aiven, ScaleGrid, Redis Cloud, YugabyteDB Managed (Aeon), TiDB Cloud, and ClickHouse Cloud (the category leaders). 
+---
 
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for Kubernetes database cluster operators (`CloudNativePG`, `KubeBlocks`, `Percona Everest`, `Zalando Postgres Operator`, `Vitess`, `Percona Operators`), distributed SQL & NoSQL clustered databases (`CockroachDB`, `YugabyteDB`, `TiDB`, `ClickHouse`, `ScyllaDB`, `Couchbase Server`), and high-availability consensus, pooling & monitoring engines (`Patroni`, `PgBouncer`, `ProxySQL`, `Orchestrator`, `Percona Monitoring and Management (PMM)`) — ideal for DBAs, DBREs, and platform engineers managing production clusters.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier Limits | Valuation / Revenue |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,130 +51,112 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[YugabyteDB Aeon (Managed)](https://yugabyte.com)** | Managed distributed PostgreSQL-compatible SQL platform automating synchronous multi-zone replication, tablet splitting, and read-replica cluster scaling. | Standard/Professional paid plans start at **$2,000/vCPU/year** (or pay-as-you-go per-minute rates). | **Free forever (Serverless):** Up to **2 vCPU**, **16 GiB RAM**, **100 GiB storage**; **14-day free trial** for multi-node clusters. | **$1.3B** valuation (Series C) |
 | **[ScaleGrid](https://scalegrid.io)** | Multi-cloud Database-as-a-Service platform offering full admin control, SSH access, custom disk sizing, and automated HA clustering for MongoDB, Redis, MySQL, and PostgreSQL. | BYOC starts at **$6/mo** (PostgreSQL/MongoDB); Dedicated hosting starts at **$13/mo** (PostgreSQL) / **$18/mo** (MongoDB). | **7-day free trial** (no credit card required; cluster deleted if no payment method added after 7 days). | **~$2.2M** est. annual revenue (privately held) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub star count (descending).*
 
+- **[etcd](https://github.com/etcd-io/etcd)** [![GitHub stars](https://img.shields.io/github/stars/etcd-io/etcd?style=social&color=white)](https://github.com/etcd-io/etcd/stargazers)  
+  Distributed, reliable key-value store for the most critical data of a distributed system, underpinning Kubernetes and Patroni leader election.
 
-
-- **[CloudNativePG](https://github.com)**  
-
-  CNCF-incubating Kubernetes operator managing clustered PostgreSQL deployments—automating primary/standby failover, quorum synchronous replication, rolling upgrades, and S3 WAL archiving without external HA tools.
-
-
-
-- **[Vitess (CNCF)](https://github.com)**  
-
-  CNCF-graduated database clustering and horizontal sharding system for scaling massive MySQL deployments on Kubernetes with transparent query routing and online resharding.
-
-
-
-- **[KubeBlocks](https://github.com)**  
-
-  Cloud-native open-source database cluster control plane on Kubernetes managing lifecycle operations, scaling, and failover across 35+ engines (PostgreSQL, MySQL, MongoDB, Redis, Kafka, ClickHouse).
-
-
-
-- **[Percona Everest](https://github.com)**  
-
-  Open-source private DBaaS and cluster administration UI/API enabling platform teams to deploy, scale, and monitor HA PostgreSQL, MySQL, and MongoDB clusters on Kubernetes.
-
-
-
-- **[Patroni (Zalando)](https://github.com)**  
-
-  Battle-tested open-source High Availability template for PostgreSQL using Python and distributed consensus stores (etcd, Consul, ZooKeeper) for automated leader election and failover.
-
-
-
-- **[Percona Monitoring and Management (PMM)](https://github.com)**  
-
-  Comprehensive open-source database observability and cluster diagnostics platform providing Query Analytics (QAN), replication lag tracking, and deep metrics for Postgres, MySQL, and MongoDB.
-
-
-
-- **[CockroachDB](https://github.com)** & **[YugabyteDB](https://github.com)**  
-
-  Cloud-native distributed SQL databases built on Raft consensus for automatic sharding, self-healing node recovery, and multi-region ACID transactions.
-
-
-
-- **[TiDB (PingCAP)](https://github.com)**  
-
-  Open-source distributed MySQL-compatible HTAP database managed by Placement Driver (`PD`) for automatic region scheduling, load balancing, and online schema changes.
-
-
-
-- **[ScyllaDB](https://github.com)**  
-
-  Ultra-low-latency, shard-per-core distributed NoSQL database (Apache Cassandra compatible) featuring autonomous workload prioritization, incremental repair, and high-throughput clustering.
-
-
-
-- **[Percona Kubernetes Operators (MongoDB, XtraDB & PostgreSQL)](https://github.com)**  
-
-  Production-grade Kubernetes operators automating replica sets, sharded MongoDB clusters, Percona XtraDB Galera clusters, and automated point-in-time recovery.
-
-
-
-- **[Zalando Postgres Operator](https://github.com)**  
-
-  Mature Kubernetes operator built atop Patroni and Spilo automating clustered PostgreSQL provisioning, PgBouncer connection pooling, and declarative role/database management.
-
-
-
-- **[GitHub Orchestrator](https://github.com)**  
-
-  High-availability MySQL replication topology manager and visualizer supporting automated master failover, topology refactoring, and raft-backed high availability.
-
-
-
-- **[PgBouncer](https://github.com)** & **[ProxySQL](https://github.com)**  
-
-  High-performance connection poolers and protocol-aware database proxies managing read/write query splitting, connection multiplexing, and seamless backend failover.
-
-
-
-- **[ClickHouse](https://github.com)**  
-
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Distributed columnar OLAP engine leveraging ClickHouse Keeper (Raft consensus) for replicated tables, distributed shard queries, and zero-downtime cluster scaling.
 
+- **[TiDB (PingCAP)](https://github.com/pingcap/tidb)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+  Open-source distributed MySQL-compatible HTAP database managed by Placement Driver (`PD`) for automatic region scheduling, load balancing, and online schema changes.
 
+- **[CockroachDB](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+  Cloud-native distributed SQL database built on Raft consensus for automatic sharding, self-healing node recovery, and multi-region ACID transactions.
 
-- **[Apache ZooKeeper](https://github.com)** & **[etcd](https://github.com)**  
+- **[Dragonfly](https://github.com/dragonflydb/dragonfly)** [![GitHub stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
+  Modern, multi-threaded in-memory datastore (Redis/Memcached compatible) engineered for massive vertical and clustered throughput with low memory overhead.
 
-  Foundational distributed consensus and configuration coordination stores underpinning leader election, cluster membership, and split-brain prevention across database clusters.
+- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+  Cloud-native L4/L7 proxy with PostgreSQL/MySQL/Redis protocol filters, health-checked load balancing, and dynamic cluster routing.
 
+- **[Valkey](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+  Linux Foundation-backed open-source in-memory key-value datastore supporting clustered hash-slot partitioning, replica promotion, and high availability.
 
+- **[Vitess (CNCF)](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+  CNCF-graduated database clustering and horizontal sharding system for scaling massive MySQL deployments on Kubernetes with transparent query routing and online resharding.
 
-- **[Citus (PostgreSQL Extension)](https://github.com)**  
+- **[ScyllaDB](https://github.com/scylladb/scylladb)** [![GitHub stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers)  
+  Ultra-low-latency, shard-per-core distributed NoSQL database (Apache Cassandra compatible) featuring autonomous workload prioritization, incremental repair, and high-throughput clustering.
 
+- **[Citus (PostgreSQL Extension)](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
   Open-source extension transforming PostgreSQL into a distributed, horizontally sharded database cluster capable of parallelizing multi-tenant and analytical queries across worker nodes.
 
+- **[Apache ZooKeeper](https://github.com/apache/zookeeper)** [![GitHub stars](https://img.shields.io/github/stars/apache/zookeeper?style=social&color=white)](https://github.com/apache/zookeeper/stargazers)  
+  Foundational distributed coordination service underpinning leader election, cluster membership, and split-brain prevention across database clusters.
 
+- **[YugabyteDB](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+  High-performance distributed SQL database (PostgreSQL-compatible) built on Raft consensus with automatic sharding, multi-zone resilience, and geo-distributed clustering.
 
-- **[Valkey](https://github.com)** & **[Dragonfly](https://github.com)**  
+- **[CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
+  CNCF-incubating Kubernetes operator managing clustered PostgreSQL deployments—automating primary/standby failover, quorum synchronous replication, rolling upgrades, and S3 WAL archiving.
 
-  High-throughput open-source in-memory databases supporting clustered hash-slot partitioning, replica promotion, and multi-threaded snapshotting.
+- **[Patroni (Zalando)](https://github.com/zalando/patroni)** [![GitHub stars](https://img.shields.io/github/stars/zalando/patroni?style=social&color=white)](https://github.com/zalando/patroni/stargazers)  
+  Battle-tested open-source High Availability template for PostgreSQL using Python and distributed consensus stores (etcd, Consul, ZooKeeper) for automated leader election and failover.
 
+- **[Chaos Mesh](https://github.com/chaos-mesh/chaos-mesh)** [![GitHub stars](https://img.shields.io/github/stars/chaos-mesh/chaos-mesh?style=social&color=white)](https://github.com/chaos-mesh/chaos-mesh/stargazers)  
+  CNCF cloud-native chaos engineering platform for testing database cluster failover resilience, network partitions, and pod/disk faults on Kubernetes.
 
+- **[Jepsen](https://github.com/jepsen-io/jepsen)** [![GitHub stars](https://img.shields.io/github/stars/jepsen-io/jepsen?style=social&color=white)](https://github.com/jepsen-io/jepsen/stargazers)  
+  Distributed systems verification framework for testing database cluster linearizability, partition tolerance, and consensus correctness under fault injection.
 
-- **[Couchbase Server (Community Edition)](https://github.com)**  
+- **[HAProxy](https://github.com/haproxy/haproxy)** [![GitHub stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
+  Industry-standard TCP/TLS health-checked load balancer routing application traffic to active database primary and read-replica nodes.
 
-  Distributed memory-first document and key-value database featuring built-in vBucket auto-sharding, one-click cluster rebalancing, and a web admin console.
+- **[ProxySQL](https://github.com/sysown/proxysql)** [![GitHub stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
+  High-performance, protocol-aware MySQL proxy managing read/write query splitting, connection multiplexing, query caching, and seamless backend failover.
 
+- **[GitHub Orchestrator](https://github.com/openark/orchestrator)** [![GitHub stars](https://img.shields.io/github/stars/openark/orchestrator?style=social&color=white)](https://github.com/openark/orchestrator/stargazers)  
+  High-availability MySQL replication topology manager and visualizer supporting automated master failover, topology refactoring, and Raft-backed high availability.
 
+- **[Zalando Postgres Operator](https://github.com/zalando/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
+  Mature Kubernetes operator built atop Patroni and Spilo automating clustered PostgreSQL provisioning, PgBouncer connection pooling, and declarative role/database management.
 
-### Additional Strong Open-Source Options
+- **[CloudBeaver](https://github.com/dbeaver/cloudbeaver)** [![GitHub stars](https://img.shields.io/github/stars/dbeaver/cloudbeaver?style=social&color=white)](https://github.com/dbeaver/cloudbeaver/stargazers)  
+  Lightweight web-based database management and SQL administration console supporting PostgreSQL, MySQL, ClickHouse, and distributed SQL clusters.
 
+- **[pgBackRest](https://github.com/pgbackrest/pgbackrest)** [![GitHub stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
+  Reliable, parallel PostgreSQL backup and restore engine supporting WAL archiving, point-in-time recovery, and rapid standby node bootstrapping across large clusters.
 
+- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** [![GitHub stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
+  Lightweight connection pooler for PostgreSQL reducing connection overhead and enabling graceful traffic draining during cluster failovers.
 
-- **[HAProxy](https://github.com)** and **[Envoy Proxy](https://github.com)** for TCP/TLS health-checked load balancing routing application traffic to active primary and read-replica nodes.
+- **[Crunchy Postgres Operator (PGO)](https://github.com/CrunchyData/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
+  Enterprise-grade Kubernetes operator for PostgreSQL providing declarative HA clustering, pgBackRest backups, PgBouncer pooling, and Prometheus monitoring.
 
-- **[CockroachDB DB Console](https://github.com)** and **[CloudBeaver](https://github.com)** for visual cluster topology inspection, hot-spot debugging, and SQL administration.
+- **[KubeBlocks](https://github.com/apecloud/kubeblocks)** [![GitHub stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
+  Cloud-native open-source database cluster control plane on Kubernetes managing lifecycle operations, scaling, and failover across 35+ engines (PostgreSQL, MySQL, MongoDB, Redis, Kafka, ClickHouse).
 
-- **[pgBackRest](https://github.com)** for parallel cluster backup, WAL archiving, and rapid standby node bootstrapping across large PostgreSQL clusters.
+- **[Altinity ClickHouse Operator](https://github.com/Altinity/clickhouse-operator)** [![GitHub stars](https://img.shields.io/github/stars/Altinity/clickhouse-operator?style=social&color=white)](https://github.com/Altinity/clickhouse-operator/stargazers)  
+  Production-grade Kubernetes operator for deploying, scaling, and managing ClickHouse clusters with automated shard/replica topology management.
 
-- **[Chaos Mesh](https://github.com)** and **[Jepsen](https://github.com)** for testing database cluster failover resilience, network partitions, and consensus correctness.
+- **[Percona Monitoring and Management (PMM)](https://github.com/percona/pmm)** [![GitHub stars](https://img.shields.io/github/stars/percona/pmm?style=social&color=white)](https://github.com/percona/pmm/stargazers)  
+  Comprehensive open-source database observability and cluster diagnostics platform providing Query Analytics (QAN), replication lag tracking, and deep metrics for Postgres, MySQL, and MongoDB.
 
-- Many community **Prometheus Exporters (`postgres_exporter`, `mysqld_exporter`, `mongodb_exporter`) + Grafana** dashboards for cluster health alerting.
+- **[Percona Everest](https://github.com/percona/everest)** [![GitHub stars](https://img.shields.io/github/stars/percona/everest?style=social&color=white)](https://github.com/percona/everest/stargazers)  
+  Open-source private DBaaS and cluster administration UI/API enabling platform teams to deploy, scale, and monitor HA PostgreSQL, MySQL, and MongoDB clusters on Kubernetes.
+
+- **[Percona Operator for PostgreSQL](https://github.com/percona/percona-postgresql-operator)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-postgresql-operator?style=social&color=white)](https://github.com/percona/percona-postgresql-operator/stargazers)  
+  Production-grade Kubernetes operator automating HA PostgreSQL clusters, Patroni failover, PgBouncer pooling, and automated point-in-time recovery.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Database-Cluster-Administration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Database-Cluster-Administration&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Database Cluster Administration**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with fellow DBAs, DBREs, and platform engineers
+- ☕ **Buy me a coffee / Sponsor** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)

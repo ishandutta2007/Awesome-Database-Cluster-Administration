@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Cluster Administration](https://mongodb.com)**  
-
-  Multi-cloud cluster management platform automating replica-set elections, horizontal range/hashed sharding, live workload-based auto-scaling, and rolling zero-downtime upgrades.
-
-
-
-- **[CockroachDB Cloud](https://cockroachlabs.com)**  
-
-  Managed distributed SQL cluster platform featuring Raft-based consensus replication, automated multi-region topology balancing, and survivability across availability zone or region failures.
-
-
-
-- **[Couchbase Capella](https://couchbase.com)**  
-
-  Cloud-native distributed NoSQL platform uniting multi-dimensional scaling (MDS) across data, index, query, and search nodes with automated cross-datacenter replication (XDCR).
-
-
-
-- **[DataStax Astra DB](https://datastax.com)**  
-
-  Serverless, multi-cloud Apache Cassandra-as-a-Service eliminating manual ring rebalancing, tombstone compaction tuning, and node-level cluster administration.
-
-
-
-- **[Aiven](https://aiven.io)**  
-
-  Multi-cloud managed open-source data platform operating clustered PostgreSQL, MySQL, Valkey/Redis, Apache Kafka, ClickHouse, and OpenSearch across AWS, GCP, and Azure.
-
-
-
-- **[ScaleGrid](https://scalegrid.io)**  
-
-  Multi-cloud Database-as-a-Service platform offering full admin control, SSH access, custom disk sizing, and automated HA clustering for MongoDB, Redis, MySQL, and PostgreSQL.
-
-
-
-- **[Redis Cloud (Redis Enterprise)](https://redis.io)**  
-
-  Managed clustered in-memory database supporting active-active CRDT geo-replication, dynamic shard rebalancing, and automated failover with sub-millisecond latency.
-
-
-
-- **[YugabyteDB Aeon (Managed)](https://yugabyte.com)**  
-
-  Managed distributed PostgreSQL-compatible SQL platform automating synchronous multi-zone replication, tablet splitting, and read-replica cluster scaling.
-
-
-
-- **[TiDB Cloud (PingCAP)](https://pingcap.com)**  
-
-  Fully managed distributed HTAP database separating stateless SQL compute, transactional TiKV storage, and columnar TiFlash nodes with elastic auto-scaling.
-
-
-
-- **[ClickHouse Cloud](https://clickhouse.com)**  
-
-  Serverless clustered analytical database built on SharedMergeTree architecture decoupling object storage from auto-scaling compute replicas.
+| Product | Description | Pricing (Starting Tier) | Free Tier Limits | Valuation / Revenue |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ClickHouse Cloud](https://clickhouse.com)** | Serverless clustered analytical database built on SharedMergeTree architecture decoupling object storage from auto-scaling compute replicas. | Basic tier starts at **$0.2181/compute unit-hr** + **$25.30/TB-mo** storage (approx. $66.52/mo at 6 hrs/day). | **30-day free trial** with **$300 in credits** (scales to zero when idle). | **$25B** valuation (Series E; ~$500M ARR) |
+| **[MongoDB Atlas Cluster Administration](https://mongodb.com)** | Multi-cloud cluster management platform automating replica-set elections, horizontal range/hashed sharding, live workload-based auto-scaling, and rolling zero-downtime upgrades. | Flex tier starts at **$0.011/hr** (~$8–$30/mo); Dedicated M10+ starts at **$0.08/hr** (~$58/mo). | **Free forever (M0):** **512 MB** storage, shared vCPU/RAM, 500 max connections, 100 ops/sec, 10 GB transfer. | **$21B** market cap (NASDAQ: MDB; $2.5B+ revenue) |
+| **[CockroachDB Cloud](https://cockroachlabs.com)** | Managed distributed SQL cluster platform featuring Raft-based consensus replication, automated multi-region topology balancing, and survivability across availability zone or region failures. | Basic pay-as-you-go starts at **$0/mo**; overages billed at **$0.50/GiB** storage and **$0.20/1M RUs**. | **Free forever (Basic):** **10 GiB** storage/mo and **50M Request Units (RUs)**/mo, scales to zero when idle. | **$5B** valuation (Series F) |
+| **[Aiven](https://aiven.io)** | Multi-cloud managed open-source data platform operating clustered PostgreSQL, MySQL, Valkey/Redis, Apache Kafka, ClickHouse, and OpenSearch across AWS, GCP, and Azure. | Developer tier starts at **$5/mo** (1 CPU, 1 GB RAM, 8 GB storage for PostgreSQL/MySQL). | **Free forever (PostgreSQL):** **1 GB** storage, 1 CPU, 1 GB RAM, **20 max connections**, auto-pauses on inactivity. | **$3B** valuation (Series D; $100M+ ARR) |
+| **[TiDB Cloud (PingCAP)](https://pingcap.com)** | Fully managed distributed HTAP database separating stateless SQL compute, transactional TiKV storage, and columnar TiFlash nodes with elastic auto-scaling. | Starter pay-as-you-go overages start at **$0.20/GiB-mo** row storage and **$0.10/1M RUs**. | **Free forever (Starter):** **25 GiB** row storage, **25 GiB** columnar storage, **250M RUs**/mo across up to 5 instances. | **$3B** valuation (Series D) |
+| **[Redis Cloud (Redis Enterprise)](https://redis.io)** | Managed clustered in-memory database supporting active-active CRDT geo-replication, dynamic shard rebalancing, and automated failover with sub-millisecond latency. | Essentials paid tier starts at **$5/mo** (250 MB); Pro dedicated starts at **$200/mo** minimum. | **Free forever (Essentials):** **30 MB** database, **30 concurrent connections**, 100 ops/sec, 5 GB monthly bandwidth. | **$2B** valuation (Series G; $300M+ ARR) |
+| **[DataStax Astra DB](https://datastax.com)** | Serverless, multi-cloud Apache Cassandra-as-a-Service eliminating manual ring rebalancing, tombstone compaction tuning, and node-level cluster administration. | Pay-as-you-go starts at **$0.60–$0.66 per 1M reads** (metered via Resource Units). | **Free forever:** **$25/mo** in recurring usage credits, up to **5 databases** (hibernates when exhausted/inactive). | **$1.6B** valuation (Series G; acquired by IBM) |
+| **[Couchbase Capella](https://couchbase.com)** | Cloud-native distributed NoSQL platform uniting multi-dimensional scaling (MDS) across data, index, query, and search nodes with automated cross-datacenter replication (XDCR). | Basic plan starts at **$0.15/hr per node** (consumption-based node-hours). | **Free forever:** **1 node** with **8 GB RAM** (Data, Index, Query, Search, and App Services; pauses on inactivity). | **$1.3B** market cap (NASDAQ: BASE; ~$215M revenue) |
+| **[YugabyteDB Aeon (Managed)](https://yugabyte.com)** | Managed distributed PostgreSQL-compatible SQL platform automating synchronous multi-zone replication, tablet splitting, and read-replica cluster scaling. | Standard/Professional paid plans start at **$2,000/vCPU/year** (or pay-as-you-go per-minute rates). | **Free forever (Serverless):** Up to **2 vCPU**, **16 GiB RAM**, **100 GiB storage**; **14-day free trial** for multi-node clusters. | **$1.3B** valuation (Series C) |
+| **[ScaleGrid](https://scalegrid.io)** | Multi-cloud Database-as-a-Service platform offering full admin control, SSH access, custom disk sizing, and automated HA clustering for MongoDB, Redis, MySQL, and PostgreSQL. | BYOC starts at **$6/mo** (PostgreSQL/MongoDB); Dedicated hosting starts at **$13/mo** (PostgreSQL) / **$18/mo** (MongoDB). | **7-day free trial** (no credit card required; cluster deleted if no payment method added after 7 days). | **~$2.2M** est. annual revenue (privately held) |
 
 
 
